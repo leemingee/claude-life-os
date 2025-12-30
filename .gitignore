@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# Private data directories (these live in ~/.claude/, not repo)
+# Keep directory structure but ignore contents
+journal/*
+!journal/.gitkeep
+metrics/*
+!metrics/.gitkeep
+brain-dumps/*
+!brain-dumps/.gitkeep
+brain-dumps/analysis/*
+!brain-dumps/analysis/.gitkeep
+briefs/*
+!briefs/.gitkeep
+
+# Workflow features (personal workflow state)
+features/
+
+# Reference materials (research, not needed in repo)
+ref-repo/
+ref-docs/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Personal overrides (in case someone puts personal files here)
+CLAUDE.local.md
+NOW.local.md
